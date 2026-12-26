@@ -1,6 +1,12 @@
 # Meus Desafios Criativos
 
+<strong>Tecnologias Utilizadas:</strong> Markdown, engenharia de prompt e IA generativa (agentes de IA).
+
 Repositório com os desafios criativos que desenvolvo na DIO, reunindo entregas práticas de estudo em tecnologia e inteligência artificial.
+
+Habilidades e tecnologias necessárias para montar as entregas e disponibilizar no GitHub: </br>
+
+[![My Skills](https://skillicons.dev/icons?i=md,ai,git,github)](https://skillicons.dev)
 
 ## Desafios
 
@@ -23,3 +29,7 @@ O arquivo traz:
 ## Autor
 
 **Jonas Tófoli** — Analista de Sistemas, dados e gestão de IA no setor público.
+
+---
+
+Feito por [Jonas Tófoli](https://github.com/jjuniortt) 🙃
